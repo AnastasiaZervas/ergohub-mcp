@@ -1,5 +1,10 @@
 # ErgoHub MCP
 
+[![CI](https://github.com/AnastasiaZervas/ergohub-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/AnastasiaZervas/ergohub-mcp/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)
+![MCP](https://img.shields.io/badge/MCP-stdio%20%7C%20Streamable%20HTTP-black)
+![Licence: proprietary](https://img.shields.io/badge/licence-proprietary-lightgrey)
+
 **Part of the [ErgoHub](https://github.com/AnastasiaZervas/ErgoHub) ecosystem.**
 The web platform lives in its own repository; this server is the layer through which
 AI assistants, including the one built into ErgoHub, work with it.
